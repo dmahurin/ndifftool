@@ -1,5 +1,5 @@
 NEU ?= neu
-BUILD_FLAGS ?= --release --embed-resources
+BUILD_FLAGS ?= --release
 
 .PHONY: all check bootstrap update ensure-assets build app run serve clean distclean help
 
