@@ -225,7 +225,6 @@ body {
 
 .ndiff-line-deleted {
   background-color: var(--deleted-bg);
-  border-bottom: 1px solid red;
 }
 
 .ndiff-line-changed {
@@ -274,7 +273,6 @@ body {
 
 .cm-merge-r-deleted {
   background-color: var(--deleted-bg);
-  border-bottom: 1px solid red;
 }
 
 /* CodeMirror MergeView overrides */
@@ -287,11 +285,27 @@ body {
 .CodeMirror-merge-r-connect, 
 .CodeMirror-merge-l-connect {
   fill: var(--connect-fill) !important;
-  stroke: var(--connect-stroke) !important;
+  stroke: none !important;
 }
 
 .CodeMirror-merge-r-chunk { background: var(--chunk-bg) !important; }
 .CodeMirror-merge-l-chunk { background: var(--chunk-bg) !important; }
+
+.CodeMirror-merge-r-chunk-start,
+.CodeMirror-merge-r-chunk-end,
+.CodeMirror-merge-l-chunk-start,
+.CodeMirror-merge-l-chunk-end,
+.CodeMirror-merge-r-inserted-start,
+.CodeMirror-merge-r-inserted-end,
+.CodeMirror-merge-l-inserted-start,
+.CodeMirror-merge-l-inserted-end,
+.CodeMirror-merge-r-deleted-start,
+.CodeMirror-merge-r-deleted-end,
+.CodeMirror-merge-l-deleted-start,
+.CodeMirror-merge-l-deleted-end {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
 
 .CodeMirror-merge-r-inserted, 
 .CodeMirror-merge-l-inserted {
