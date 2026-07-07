@@ -310,11 +310,21 @@ body {
 .CodeMirror-merge-r-inserted, 
 .CodeMirror-merge-l-inserted {
   background-color: var(--inserted-bg) !important;
+  background-image: none !important;
+  text-decoration: none !important;
 }
 
 .CodeMirror-merge-r-deleted, 
 .CodeMirror-merge-l-deleted {
   background-color: var(--deleted-bg) !important;
+  background-image: none !important;
+  text-decoration: none !important;
+}
+
+.cm-merge-r-inserted,
+.cm-merge-r-deleted {
+  background-image: none !important;
+  text-decoration: none !important;
 }
 
 /* Modal Styling */
