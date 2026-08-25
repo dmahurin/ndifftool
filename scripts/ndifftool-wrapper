@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+BIN_DIR=$(dirname "$(realpath "$0")")
+
+# Locate companion binary in libexec/ndifftool
+if [ -x "$BIN_DIR/../libexec/ndifftool/ndifftool" ]; then
+  EXEC_PATH="$BIN_DIR/../libexec/ndifftool/ndifftool"
+elif [ -x "$BIN_DIR/ndifftool-bin" ]; then
+  EXEC_PATH="$BIN_DIR/ndifftool-bin"
+else
+  echo "Error: ndifftool binary not found relative to $BIN_DIR" >&2
+  exit 1
+fi
+
+exec "$EXEC_PATH" "$@"

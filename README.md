@@ -49,6 +49,37 @@ The active pane is highlighted. Click a pane to make it active, select lines in 
 
 Use the `Save` button to write the active pane back to its original file path. On exit, `ndifftool` prompts for any modified files that have not been saved.
 
+## Installation
+
+### Using Homebrew
+
+Install from the tap repository:
+
+```sh
+brew install openrightorg/tap/ndifftool
+```
+
+Or add the tap first:
+
+```sh
+brew tap openrightorg/tap
+brew install ndifftool
+```
+
+### From Source
+
+```sh
+make bootstrap
+make build
+sudo make install
+```
+
+By default, the wrapper executable is installed to `/usr/local/bin/ndifftool` and the runtime binary and `resources.neu` package are installed to `/usr/local/libexec/ndifftool/`. You can specify a custom installation prefix:
+
+```sh
+make install PREFIX=$HOME/.local
+```
+
 ## Building
 
 Install the Neutralino CLI:
